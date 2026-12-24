@@ -52,12 +52,14 @@ O coeficiente médio de aglomeração de um grafo é a média de todos os coefic
 Em que k é o grau do vértice v e n é o número de vizinhos de v que são vizinhos entre si.
 
 ## Compilação
+
+Requer apenas Python 3, sem dependências.
 Para utilizar o projeto desenvolvido, é necessário que o arquivo soc.dolphins.mtx esteja na mesma pasta do código .py. Caso queira utilizar-se um outro arquivo .mtx, é necessário alterar no código fonte.
 
 Com isso, basta compilar o arquivo .py no terminal.
 
 ```console
-python tag_p1_202033202.py
+python3 tag_p1_202033202.py
 ```
 
 ## Interface
@@ -75,3 +77,10 @@ Nas figuras abaixos é possível ver capturas de tela de trechos cada uma dessas
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+---
+
+> **Sobre esta versão:** o projeto original foi feito sem IA. Em 24/12/2026, o repositório foi revitalizado com auxílio de IA (Claude). [Ver a versão original](https://github.com/ciriatico/Bron-Kerbosch-Algorithm/tree/v1.0.0).
+>
+> O que a IA fez:
+> - Conferiu que o programa ainda roda (Python 3.12) e completou as instruções de execução. O código não mudou.
